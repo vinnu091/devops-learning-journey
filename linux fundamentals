@@ -1,0 +1,45 @@
+# 🐧 Linux Fundamentals & Commands
+
+Started exploring Linux fundamentals and practicing essential terminal commands to build a stronger understanding of operating systems and development environments.
+
+---
+
+## 📚 Recently Worked With
+
+* File & Directory Management
+* Navigation Commands
+* Permissions
+* Package Management
+* Process Monitoring
+* Basic Networking Commands
+
+---
+
+## 💻 Commands Explored So Far
+
+`pwd` • `ls` • `cd` • `mkdir` • `touch` • `cp` • `mv` • `rm` • `cat` • `nano` • `chmod` • `sudo` • `ps` • `top` • `kill` • `ping` • `ifconfig` • `apt update` • `apt install`,
+...and much more.
+
+---
+
+##  Learning Outcomes
+
+Learning Linux has helped me:
+
+* Understand how systems work behind the scenes
+* Improve command-line confidence
+* Learn file handling and permissions
+* Explore package and process management
+
+---
+
+## 🔥 Next Goals
+
+* Shell Scripting
+* Linux Administration
+* Cybersecurity Concepts
+* Networking Fundamentals
+
+---
+
+⭐ This repository is part of my Linux learning journey and continuous exploration of system fundamentals.
